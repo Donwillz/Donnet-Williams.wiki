@@ -9,6 +9,13 @@
 --- | --- | ---
 |col1 text | col2 text | col3 text |
 
+![Egusi and eba](https://github.com/user-attachments/assets/63f873c7-bed9-4d9c-8514-039e9d52007c)
+
+
+
+
 ## heading 2
 
 ### heading 3
+
+[chikadonnet@gmail.com](mailto:chikadonnet@gmail.com)
